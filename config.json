@@ -1,0 +1,18 @@
+{
+  "serializer": "json",
+  "topology_specs": "topologies",
+  "virtualenv_specs": "venv",
+  "envs": {
+    "local": {
+      "nimbus": "localhost",
+      "workers": [
+        {
+          "host": "localhost",
+          "port": 22,
+          "user": "daniel"
+        }
+      ],
+      "virtualenv_root": "/home/daniel/Desktop/BigData_Project/crypto_storm/venv"
+    }
+  }
+}

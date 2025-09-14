@@ -1,0 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+*.env
+
+# Streamparse / Leiningen
+target/
+classes/
+.checkouts/
+*.jar
+*.class
+
+# Logs
+*.log
+logs/
+storm-local/
+storm-data/
+storm-workdir/
+
+# IDEs/editors
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
